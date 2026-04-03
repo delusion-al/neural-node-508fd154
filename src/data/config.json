@@ -1,0 +1,79 @@
+{
+  "brand": {
+    "logo": "https://cdn.iconscout.com/icon/free/png-256/shop-1768051-1502220.png",
+    "name": "Condemar",
+    "colors": {
+      "primary": "#0052CC",
+      "accent": "#FFAB00"
+    },
+    "primaryColor": "#e11d48",
+    "visual_logic": {
+      "psychology": "Deep Blue establishes corporate trust and stability; Vibrant Orange creates high-contrast urgency for conversion points.",
+      "accessibility_check": "CTA #FF9900 against #003366 exceeds WCAG 2.1 AA contrast ratio (approx 4.5:1).",
+      "visual_pop_strategy": "Isolate CTA color strictly for 'Get Started' and 'Request Demo' buttons to minimize cognitive load."
+    },
+    "secondaryColor": "#f3f4f6"
+  },
+  "seo": {
+    "title": "Structural Improvement Plan Framework",
+    "description": "A comprehensive logic implementation for analyzing and enhancing organizational and systemic structural efficiencies.",
+    "h_hierarchy": {
+      "h1": "The Most Secure Payment Gateway for B2B Enterprises",
+      "h2": [
+        "Seamless Integration for Your Financial Stack",
+        "Uncompromised Security and Compliance",
+        "Scale Your Global Payments Effortlessly"
+      ],
+      "h3": [
+        "PCI-DSS Level 1 Certified",
+        "Real-time Fraud Detection",
+        "Multi-currency Support"
+      ]
+    },
+    "technical_tags": {
+      "og_title": "Secure B2B Payments | SecurePay",
+      "canonical": "https://securepay.com/b2b-gateway",
+      "schema_markup": "Organization, SoftwareApplication, FAQPage",
+      "og_description": "Experience the future of enterprise payments with SecurePay."
+    }
+  },
+  "pages": [
+    {
+      "slug": null,
+      "components": [
+        {
+          "type": "Hero",
+          "props": {
+            "title": "Welcome to Condemar",
+            "subtitle": "The absolute best cafe experience near .",
+            "buttonPrimary": {
+              "url": "#",
+              "text": "Book Now"
+            }
+          }
+        },
+        {
+          "type": "ContactForm",
+          "props": {
+            "title": "Get in Touch"
+          }
+        }
+      ]
+    }
+  ],
+  "navbar": [
+    {
+      "url": "/",
+      "label": "Home"
+    },
+    {
+      "url": "/services",
+      "label": "Services"
+    },
+    {
+      "url": "#contact",
+      "label": "Contact"
+    }
+  ],
+  "updated_at": "2026-04-03T15:53:22.936Z"
+}
