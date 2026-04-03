@@ -3,8 +3,8 @@
     "logo": "https://cdn.iconscout.com/icon/free/png-256/shop-1768051-1502220.png",
     "name": "Condemar",
     "colors": {
-      "primary": "#0052CC",
-      "accent": "#FFAB00"
+      "accent": "#FFAB00",
+      "primary": "#0052CC"
     },
     "primaryColor": "#e11d48",
     "visual_logic": {
@@ -75,5 +75,5 @@
       "label": "Contact"
     }
   ],
-  "updated_at": "2026-04-03T15:53:22.936Z"
+  "updated_at": "2026-04-03T17:11:54.393Z"
 }
